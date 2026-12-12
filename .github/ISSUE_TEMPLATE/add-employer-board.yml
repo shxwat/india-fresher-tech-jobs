@@ -1,0 +1,32 @@
+name: Add an employer careers board
+description: Suggest an employer whose careers board lists fresher roles in India.
+title: "Add board: <company>"
+labels: ["employer-board"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Careers board URL
+      description: Public Greenhouse, Lever, Ashby, Workable or SmartRecruiters board run by the employer.
+      placeholder: https://jobs.lever.co/example
+    validations:
+      required: true
+  - type: input
+    id: example
+    attributes:
+      label: Example fresher role in India (optional)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The board belongs to the employer, not a recruiter or portal.
+          required: true
+        - label: The employer does not ask candidates to pay any fee.
+          required: true
